@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="350" viewBox="0 0 1200 350"
+     role="img" aria-labelledby="title desc">
+  <title id="title">guotu-gis 离线国土规划与勘界质检架构</title>
+  <desc id="desc">Minimal monochrome engineering specification diagram showing read-only GDB backup feeding three statutory offline tracks and deterministic deliverables.</desc>
+
+  <rect width="1200" height="350" fill="#121315"/>
+  <rect x="20" y="20" width="1160" height="310" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+
+  <g id="gt-header" transform="translate(52, 60)">
+    <text x="0" y="0" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" font-weight="600" fill="#D94136" letter-spacing="2">ARCHITECTURE  /  OFFLINE STATUTORY PIPELINE</text>
+    <text x="1096" y="0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#8F9298">原库备份先行 · BSM 三层豁免 · 零外网请求</text>
+    <line x1="0" y1="16" x2="1096" y2="16" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+  </g>
+
+  <g id="gt-connectors" fill="none" stroke="#D94136" stroke-width="1.8">
+    <path d="M264,196 L300,196 L300,122 L332,122"/>
+    <path d="M264,196 L332,196"/>
+    <path d="M264,196 L300,196 L300,270 L332,270"/>
+    <path d="M876,122 L908,122 L908,196 L940,196"/>
+    <path d="M876,196 L940,196"/>
+    <path d="M876,270 L908,270 L908,196 L940,196"/>
+  </g>
+
+  <g id="col-intake" transform="translate(52, 114)">
+    <rect x="0" y="0" width="212" height="164" fill="#181A1E" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+    <line x1="0" y1="0" x2="212" y2="0" stroke="#D94136" stroke-width="2.4"/>
+    <text x="18" y="34" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" fill="#9A9CA0" letter-spacing="1.2">00 / INTAKE</text>
+    <text x="18" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" fill="#F5F5F3">副本隔离输入</text>
+    <text x="18" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" fill="#A6A8AE">GDB · SHP · 报批 TXT</text>
+    <text x="18" y="142" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" fill="#D94136">arcpy.Copy 备份优先</text>
+  </g>
+
+  <g id="track-a" transform="translate(332, 92)">
+    <rect x="0" y="0" width="544" height="60" fill="#181A1E" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="20" y="26" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" font-weight="700" fill="#D94136">01</text>
+    <text x="52" y="27" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#F5F5F3">编码与面积统计</text>
+    <text x="52" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" fill="#9A9CA0">三调扣田坎 · 用地用海 24 类 · 湘源 GHYD · 三线占用</text>
+  </g>
+
+  <g id="track-b" transform="translate(332, 166)">
+    <rect x="0" y="0" width="544" height="60" fill="#181A1E" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="20" y="26" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" font-weight="700" fill="#D94136">02</text>
+    <text x="52" y="27" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#F5F5F3">勘测定界与部委报批</text>
+    <text x="52" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" fill="#9A9CA0">地类回推双方案 · 界址点 O(N) 重排 · 7 套明文 TXT</text>
+  </g>
+
+  <g id="track-c" transform="translate(332, 240)">
+    <rect x="0" y="0" width="544" height="60" fill="#181A1E" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="20" y="26" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" font-weight="700" fill="#D94136">03</text>
+    <text x="52" y="27" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#F5F5F3">建库质检与 CAD 输出</text>
+    <text x="52" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" fill="#9A9CA0">村规建库 · 动态维护 GDB 拓扑/BSM · 几何修复 · DXF</text>
+  </g>
+
+  <g id="col-output" transform="translate(940, 114)">
+    <rect x="0" y="0" width="208" height="164" fill="#181A1E" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+    <line x1="0" y1="0" x2="208" y2="0" stroke="#F5F5F3" stroke-width="2.4"/>
+    <text x="18" y="34" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" fill="#9A9CA0" letter-spacing="1.2">04 / OUTPUT</text>
+    <text x="18" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" fill="#F5F5F3">规范离线交付</text>
+    <text x="18" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" fill="#A6A8AE">Excel · 明文 TXT</text>
+    <text x="18" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" fill="#A6A8AE">质检报告 · 副本 GDB</text>
+  </g>
+</svg>
