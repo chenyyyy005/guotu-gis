@@ -1,0 +1,33 @@
+版权声明
+========
+
+本 skill (cad-export-by-symbols) 的算法思想参考 CCTool 项目
+(https://github.com/ ..., 源模块 Scripts/LayerExport/Export2CADBySymbols.xaml.cs),
+CCTool 采用 LGPL-3.0 协议。
+
+重要说明:
+1. 本 skill 的代码全部用 Python (ezdxf 库) 重新实现,未搬运或复制 CCTool 的 C# 源代码。
+   仅借鉴了"CIM 渲染器解析取色 -> 按 CAD 图层分类 -> 写 Hatch 填充"的算法思想。
+2. CCTool 原版用 ACadSharp (LGPL-3.0, C# NuGet 包) 直接写 DWG;
+   本 skill 用 ezdxf (MIT 协议, 纯 Python) 写 DXF, 协议更宽松, 避免 LGPL 约束。
+3. 渲染器解析逻辑、图层名清洗规则、颜色解码方法均为独立 Python 实现, 与 CCTool 无代码级共享。
+
+依赖库协议:
+- ezdxf: MIT License (https://github.com/mozman/ezdxf)
+- geopandas: BSD-3-Clause License
+- shapely: BSD-3-Clause License
+- pyogrio: MIT License
+
+本 skill 自身采用 GPL-3.0 协议发布。
+
+---
+
+LGPL-3.0 参考声明 (因参考了 CCTool 的算法思想):
+
+CCTool Copyright (C) 作者所有
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU Lesser General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+完整 LGPL-3.0 协议文本见: https://www.gnu.org/licenses/lgpl-3.0.html

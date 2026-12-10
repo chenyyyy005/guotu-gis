@@ -1,0 +1,24 @@
+行政区政府代码字典 (county_data.json / township_data.json) 来源声明
+==================================================================
+
+来源项目: CCTool
+项目地址: https://github.com/xunchang1019/CCTool (或 CCTool 开源仓库)
+协议: LGPL-3.0-or-later
+
+本 skill 的 assets/county_data.json 与 assets/township_data.json 文件,
+源自 CCTool 项目的 Data/Json/county_data.json 与 Data/Json/township_data.json。
+
+依据 LGPL-3.0 协议:
+- 上述字典文件作为数据资源可独立使用与再分发
+- 本 skill 的 scripts/*.py 代码为独立重新实现的 Python 版本,
+  与 CCTool 的 C# 实现 (AdministrativeCodeLookup.cs /
+  AdministrativeCodeDecode.xaml.cs) 无代码继承关系, 仅借鉴解码逻辑思路
+- 使用者如需修改字典数据, 建议同步追溯 CCTool 上游更新
+
+LGPL-3.0 协议全文: https://www.gnu.org/licenses/lgpl-3.0.html
+
+数据时间点: 约 2021-2022 年 (含 2021 新设立的新疆新星市 659011)
+覆盖范围: 中国大陆 31 省, 3601 县级区划, 39932 乡镇/街道
+已知缺漏: 不含港澳台 (710000/810000/820000), 详见 coverage-note.md
+
+==================================================================
