@@ -87,4 +87,4 @@ py -3 scripts/jiezhidian/reorder_boundary_points.py
 
 ---
 
-如果这个离线工具箱在国土规划或勘界项目里用着顺手，欢迎点个 Star 收藏；碰到地方规程差异或脚本报错，直接提 Issue 就行。
+如果这个离线工具箱在国土规划或勘界项目里帮上了忙，欢迎点个 Star 收藏；碰到地方规程差异或脚本报错，直接提 Issue 就行。
